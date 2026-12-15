@@ -235,7 +235,7 @@ shap_values = explainer.shap_values(X_val)`,
     title: 'Data Analytics & Business Intelligence – WVH Group',
     subtitle: 'Towards Centralized Reporting: Multi-Source Accounting ETL & 11-Page Power BI Suite',
     accentColor: 'cyan',
-    screenshotUrl: '/assets/aistudio/image_b9ffb9e3.png',
+    screenshotUrl: `${import.meta.env.BASE_URL}assets/aistudio/image_b9ffb9e3.png`,
     screenshotPlaceholderLabel: 'Power BI Semantic Model — Multi-Source Star Schema (SQL Accounting SDK & AutoCount API)',
     technologies: ['Power BI', 'DAX', 'Power Query', 'Python', 'SQL Accounting SDK', 'AutoCount API', 'Excel'],
     headlineMetric: '11 Power BI Views',
@@ -430,13 +430,13 @@ for train_idx, val_idx in kf.split(X, y):
     accentColor: 'cyan',
     galleryImages: [
       {
-        url: '/assets/aistudio/image_1780f991.png',
+        url: `${import.meta.env.BASE_URL}assets/aistudio/image_1780f991.png`,
         badge: 'Prototype Exterior',
         caption:
           'RecyBot automated PET bottle kiosk (1000 × 1000 × 2000 mm) with deposit chute, touchscreen UI, and 50 L + 20 L drawer.',
       },
       {
-        url: '/assets/aistudio/Screenshot_2026-12-14_235214-Photoroom_1bfdd353.png',
+        url: `${import.meta.env.BASE_URL}assets/aistudio/Screenshot_2026-12-14_235214-Photoroom_1bfdd353.png`,
         badge: 'Mechanical & Vision CAD',
         caption:
           'Internal 3D CAD assembly: upper conveyor & servo rejection gate feeding the pusher and 216 N·m anti-jamming shredder.',
@@ -568,7 +568,7 @@ arduino_serial.write(cmd.encode())`,
     title: 'WECOP – AI-Powered Marketplace',
     subtitle: 'Inclusive Mobile Application with Voice-to-Text Publishing & AI Marketing Assistance',
     accentColor: 'purple',
-    screenshotUrl: '/assets/aistudio/Screenshot_2026-12-14_234307-Photoroom_95ba6681.png',
+    screenshotUrl: `${import.meta.env.BASE_URL}assets/aistudio/Screenshot_2026-12-14_234307-Photoroom_95ba6681.png`,
     screenshotPlaceholderLabel: 'WECOP Flutter mobile app interface',
     technologies: ['Flutter', 'Firebase (Auth, Firestore, Storage)', 'Speech-to-Text', 'Generative AI'],
     headlineMetric: 'Voice + AI · GitHub',

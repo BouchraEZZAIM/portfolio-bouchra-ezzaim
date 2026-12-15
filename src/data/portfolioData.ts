@@ -66,8 +66,8 @@ export const PORTFOLIO_PROFILE = {
   title: 'Industrial Engineering Student | Data Science & AI Enthusiast',
   heroIntro:
     'Transforming complex industrial and business datasets into predictive models, interactive analytics, and actionable intelligence.',
-  portraitUrl: '/assets/aistudio/photo__1__ac1f1f7c.png',
-  cvPdfUrl: '/assets/aistudio/Bouchra_Ezzaim_CV_847b2328.pdf',
+  portraitUrl: `${import.meta.env.BASE_URL}assets/aistudio/photo__1__ac1f1f7c.png`,
+  cvPdfUrl: `${import.meta.env.BASE_URL}assets/aistudio/Bouchra_Ezzaim_CV_847b2328.pdf`,
   email: 'Bouchra.EZZAIM@emines.um6p.ma',
   phone: '+212 624-150978',
   linkedinUrl: 'https://www.linkedin.com/in/bouchra-ezzaim/',
